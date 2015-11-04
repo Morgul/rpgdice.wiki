@@ -1,1 +1,4 @@
-Welcome to the rpgdice wiki!
+Welcome to the `rpgdice` wiki!
+
+* [[Syntax Documentation]]
+* [[API Documentation]]
